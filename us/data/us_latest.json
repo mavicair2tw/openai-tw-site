@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:53:21.882463+08:00",
+  "updatedAt": "2026-12-01T02:23:11.776534+08:00",
   "timezone": "Asia/Taipei",
   "market": "US",
   "items": [
@@ -7,65 +7,73 @@
       "label": "台積電ADR",
       "symbol": "TSM",
       "type": "Stock",
-      "price": 350.36,
-      "change": 8.02,
-      "changePercent": 2.34,
+      "price": 365.69,
+      "change": 12.35,
+      "changePercent": 3.5,
       "trend": [
         {
           "time": "22:30",
-          "close": 348.3
+          "close": 367.55
         },
         {
           "time": "22:45",
-          "close": 346.89
+          "close": 367.97
         },
         {
           "time": "23:00",
-          "close": 348.76
+          "close": 365.78
         },
         {
           "time": "23:15",
-          "close": 348.35
+          "close": 365.88
         },
         {
           "time": "23:30",
-          "close": 350.0
+          "close": 366.07
         },
         {
           "time": "23:45",
-          "close": 349.25
+          "close": 367.03
         },
         {
           "time": "00:00",
-          "close": 349.6
+          "close": 367.73
         },
         {
           "time": "00:15",
-          "close": 351.02
+          "close": 366.34
         },
         {
           "time": "00:30",
-          "close": 351.71
+          "close": 366.3
         },
         {
           "time": "00:45",
-          "close": 351.52
+          "close": 367.41
         },
         {
           "time": "01:00",
-          "close": 352.29
+          "close": 368.08
         },
         {
           "time": "01:15",
-          "close": 351.4
+          "close": 367.87
         },
         {
           "time": "01:30",
-          "close": 350.74
+          "close": 366.84
         },
         {
           "time": "01:45",
-          "close": 350.36
+          "close": 367.01
+        },
+        {
+          "time": "02:00",
+          "close": 365.75
+        },
+        {
+          "time": "02:15",
+          "close": 365.69
         }
       ]
     },
@@ -73,65 +81,73 @@
       "label": "Google",
       "symbol": "GOOG",
       "type": "Stock",
-      "price": 272.44,
-      "change": 1.46,
-      "changePercent": 0.54,
+      "price": 288.78,
+      "change": 16.34,
+      "changePercent": 6.0,
       "trend": [
         {
           "time": "22:30",
-          "close": 272.64
+          "close": 280.7
         },
         {
           "time": "22:45",
-          "close": 269.83
+          "close": 279.85
         },
         {
           "time": "23:00",
-          "close": 269.39
+          "close": 281.69
         },
         {
           "time": "23:15",
-          "close": 268.96
+          "close": 284.33
         },
         {
           "time": "23:30",
-          "close": 271.1
+          "close": 284.52
         },
         {
           "time": "23:45",
-          "close": 270.83
+          "close": 286.11
         },
         {
           "time": "00:00",
-          "close": 270.23
+          "close": 285.99
         },
         {
           "time": "00:15",
-          "close": 271.36
+          "close": 286.54
         },
         {
           "time": "00:30",
-          "close": 271.45
+          "close": 286.79
         },
         {
           "time": "00:45",
-          "close": 271.25
+          "close": 287.88
         },
         {
           "time": "01:00",
-          "close": 271.04
+          "close": 288.15
         },
         {
           "time": "01:15",
-          "close": 271.62
+          "close": 288.08
         },
         {
           "time": "01:30",
-          "close": 271.14
+          "close": 288.27
         },
         {
           "time": "01:45",
-          "close": 272.44
+          "close": 288.8
+        },
+        {
+          "time": "02:00",
+          "close": 289.0
+        },
+        {
+          "time": "02:15",
+          "close": 288.78
         }
       ]
     },
@@ -139,65 +155,73 @@
       "label": "AMD",
       "symbol": "AMD",
       "type": "Stock",
-      "price": 425.86,
-      "change": 19.83,
-      "changePercent": 4.89,
+      "price": 434.71,
+      "change": 10.17,
+      "changePercent": 2.4,
       "trend": [
         {
           "time": "22:30",
-          "close": 408.15
+          "close": 430.71
         },
         {
           "time": "22:45",
-          "close": 401.45
+          "close": 430.64
         },
         {
           "time": "23:00",
-          "close": 405.81
+          "close": 429.45
         },
         {
           "time": "23:15",
-          "close": 406.18
+          "close": 428.87
         },
         {
           "time": "23:30",
-          "close": 415.51
+          "close": 429.4
         },
         {
           "time": "23:45",
-          "close": 414.72
+          "close": 432.13
         },
         {
           "time": "00:00",
-          "close": 416.11
+          "close": 433.96
         },
         {
           "time": "00:15",
-          "close": 416.08
+          "close": 431.01
         },
         {
           "time": "00:30",
-          "close": 418.76
+          "close": 431.76
         },
         {
           "time": "00:45",
-          "close": 417.7
+          "close": 433.2
         },
         {
           "time": "01:00",
-          "close": 418.48
+          "close": 434.87
         },
         {
           "time": "01:15",
-          "close": 418.42
+          "close": 433.11
         },
         {
           "time": "01:30",
-          "close": 416.54
+          "close": 432.95
         },
         {
           "time": "01:45",
-          "close": 425.86
+          "close": 435.46
+        },
+        {
+          "time": "02:00",
+          "close": 433.94
+        },
+        {
+          "time": "02:15",
+          "close": 434.71
         }
       ]
     },
@@ -205,65 +229,73 @@
       "label": "NVIDIA",
       "symbol": "NVDA",
       "type": "Stock",
-      "price": 150.62,
-      "change": 1.32,
-      "changePercent": 0.88,
+      "price": 151.35,
+      "change": 0.86,
+      "changePercent": 0.57,
       "trend": [
         {
           "time": "22:30",
-          "close": 147.57
+          "close": 148.7
         },
         {
           "time": "22:45",
-          "close": 146.33
-        },
-        {
-          "time": "23:00",
-          "close": 147.21
-        },
-        {
-          "time": "23:15",
-          "close": 146.97
-        },
-        {
-          "time": "23:30",
-          "close": 147.95
-        },
-        {
-          "time": "23:45",
-          "close": 147.45
-        },
-        {
-          "time": "00:00",
-          "close": 148.0
-        },
-        {
-          "time": "00:15",
           "close": 148.77
         },
         {
+          "time": "23:00",
+          "close": 147.96
+        },
+        {
+          "time": "23:15",
+          "close": 148.32
+        },
+        {
+          "time": "23:30",
+          "close": 148.84
+        },
+        {
+          "time": "23:45",
+          "close": 149.39
+        },
+        {
+          "time": "00:00",
+          "close": 150.02
+        },
+        {
+          "time": "00:15",
+          "close": 149.71
+        },
+        {
           "time": "00:30",
-          "close": 148.87
+          "close": 149.99
         },
         {
           "time": "00:45",
-          "close": 148.86
+          "close": 151.3
         },
         {
           "time": "01:00",
-          "close": 148.91
+          "close": 151.85
         },
         {
           "time": "01:15",
-          "close": 149.35
+          "close": 152.01
         },
         {
           "time": "01:30",
-          "close": 149.12
+          "close": 151.96
         },
         {
           "time": "01:45",
-          "close": 150.62
+          "close": 151.57
+        },
+        {
+          "time": "02:00",
+          "close": 151.35
+        },
+        {
+          "time": "02:15",
+          "close": 151.35
         }
       ]
     },
@@ -271,65 +303,73 @@
       "label": "Tesla",
       "symbol": "TSLA",
       "type": "Stock",
-      "price": 400.36,
-      "change": 20.22,
-      "changePercent": 5.32,
+      "price": 413.4,
+      "change": 13.4,
+      "changePercent": 3.35,
       "trend": [
         {
           "time": "22:30",
-          "close": 391.86
+          "close": 409.27
         },
         {
           "time": "22:45",
-          "close": 392.05
+          "close": 405.0
         },
         {
           "time": "23:00",
-          "close": 392.79
+          "close": 407.8
         },
         {
           "time": "23:15",
-          "close": 397.7
+          "close": 407.23
         },
         {
           "time": "23:30",
-          "close": 400.14
+          "close": 407.79
         },
         {
           "time": "23:45",
-          "close": 398.22
+          "close": 406.56
         },
         {
           "time": "00:00",
-          "close": 397.57
+          "close": 407.94
         },
         {
           "time": "00:15",
-          "close": 397.76
+          "close": 406.56
         },
         {
           "time": "00:30",
-          "close": 399.29
+          "close": 406.4
         },
         {
           "time": "00:45",
-          "close": 399.45
+          "close": 407.2
         },
         {
           "time": "01:00",
-          "close": 398.9
+          "close": 408.3
         },
         {
           "time": "01:15",
-          "close": 399.19
+          "close": 409.5
         },
         {
           "time": "01:30",
-          "close": 398.66
+          "close": 410.38
         },
         {
           "time": "01:45",
-          "close": 400.36
+          "close": 412.08
+        },
+        {
+          "time": "02:00",
+          "close": 413.22
+        },
+        {
+          "time": "02:15",
+          "close": 413.4
         }
       ]
     },
@@ -337,65 +377,73 @@
       "label": "S&P 500",
       "symbol": "^GSPC",
       "type": "Index",
-      "price": 7304.1,
-      "change": 121.32,
-      "changePercent": 1.69,
+      "price": 7362.62,
+      "change": 65.13,
+      "changePercent": 0.89,
       "trend": [
         {
           "time": "22:30",
-          "close": 7240.2
+          "close": 7340.01
         },
         {
           "time": "22:45",
-          "close": 7215.57
+          "close": 7324.8
         },
         {
           "time": "23:00",
-          "close": 7238.12
+          "close": 7315.35
         },
         {
           "time": "23:15",
-          "close": 7245.17
+          "close": 7320.93
         },
         {
           "time": "23:30",
-          "close": 7271.75
+          "close": 7327.77
         },
         {
           "time": "23:45",
-          "close": 7267.99
+          "close": 7331.71
         },
         {
           "time": "00:00",
-          "close": 7260.62
+          "close": 7341.62
         },
         {
           "time": "00:15",
-          "close": 7269.5
+          "close": 7326.77
         },
         {
           "time": "00:30",
-          "close": 7278.21
+          "close": 7320.22
         },
         {
           "time": "00:45",
-          "close": 7281.03
+          "close": 7334.63
         },
         {
           "time": "01:00",
-          "close": 7276.14
+          "close": 7346.9
         },
         {
           "time": "01:15",
-          "close": 7284.08
+          "close": 7340.36
         },
         {
           "time": "01:30",
-          "close": 7278.3
+          "close": 7345.08
         },
         {
           "time": "01:45",
-          "close": 7304.1
+          "close": 7360.68
+        },
+        {
+          "time": "02:00",
+          "close": 7353.5
+        },
+        {
+          "time": "02:15",
+          "close": 7362.62
         }
       ]
     },
@@ -403,65 +451,73 @@
       "label": "美國費城半導體指數",
       "symbol": "^SOX",
       "type": "Index",
-      "price": 9212.1,
-      "change": 437.24,
-      "changePercent": 4.98,
+      "price": 9541.61,
+      "change": 354.9,
+      "changePercent": 3.86,
       "trend": [
         {
           "time": "22:30",
-          "close": 8887.52
+          "close": 9399.79
         },
         {
           "time": "22:45",
-          "close": 8866.89
+          "close": 9420.91
         },
         {
           "time": "23:00",
-          "close": 8947.85
+          "close": 9374.98
         },
         {
           "time": "23:15",
-          "close": 8934.32
+          "close": 9361.49
         },
         {
           "time": "23:30",
-          "close": 9026.54
+          "close": 9396.28
         },
         {
           "time": "23:45",
-          "close": 9015.31
+          "close": 9425.57
         },
         {
           "time": "00:00",
-          "close": 9026.94
+          "close": 9483.28
         },
         {
           "time": "00:15",
-          "close": 9061.98
+          "close": 9445.5
         },
         {
           "time": "00:30",
-          "close": 9082.59
+          "close": 9445.57
         },
         {
           "time": "00:45",
-          "close": 9072.81
+          "close": 9489.91
         },
         {
           "time": "01:00",
-          "close": 9078.41
+          "close": 9530.63
         },
         {
           "time": "01:15",
-          "close": 9062.29
+          "close": 9532.55
         },
         {
           "time": "01:30",
-          "close": 9046.97
+          "close": 9528.91
         },
         {
           "time": "01:45",
-          "close": 9212.1
+          "close": 9558.85
+        },
+        {
+          "time": "02:00",
+          "close": 9522.39
+        },
+        {
+          "time": "02:15",
+          "close": 9541.61
         }
       ]
     },
@@ -469,73 +525,105 @@
       "label": "比特幣",
       "symbol": "BTC-USD",
       "type": "Crypto",
-      "price": 60437.79,
-      "change": 1116.37,
-      "changePercent": 1.88,
+      "price": 58435.73,
+      "change": -1523.75,
+      "changePercent": -2.54,
       "trend": [
         {
-          "time": "08:00",
-          "close": 60006.56
+          "time": "20:30",
+          "close": 59329.23
         },
         {
-          "time": "08:15",
-          "close": 59949.9
+          "time": "20:45",
+          "close": 59532.54
         },
         {
-          "time": "08:30",
-          "close": 59997.43
+          "time": "21:00",
+          "close": 59577.46
         },
         {
-          "time": "08:45",
-          "close": 60120.98
+          "time": "21:15",
+          "close": 59605.08
         },
         {
-          "time": "09:00",
-          "close": 60190.19
+          "time": "21:30",
+          "close": 59218.97
         },
         {
-          "time": "09:15",
-          "close": 59959.24
+          "time": "21:45",
+          "close": 59089.68
         },
         {
-          "time": "09:30",
-          "close": 59828.58
+          "time": "22:00",
+          "close": 58897.32
         },
         {
-          "time": "09:45",
-          "close": 59850.8
+          "time": "22:15",
+          "close": 59008.71
         },
         {
-          "time": "10:00",
-          "close": 59882.3
+          "time": "22:30",
+          "close": 59330.44
         },
         {
-          "time": "10:15",
-          "close": 60013.52
+          "time": "22:45",
+          "close": 59026.22
         },
         {
-          "time": "10:30",
-          "close": 60324.78
+          "time": "23:00",
+          "close": 58795.96
         },
         {
-          "time": "10:45",
-          "close": 60351.77
+          "time": "23:15",
+          "close": 58572.25
         },
         {
-          "time": "11:00",
-          "close": 60419.32
+          "time": "23:30",
+          "close": 58815.86
         },
         {
-          "time": "11:15",
-          "close": 60214.39
+          "time": "23:45",
+          "close": 58825.74
         },
         {
-          "time": "11:30",
-          "close": 60322.14
+          "time": "00:00",
+          "close": 59097.6
         },
         {
-          "time": "11:45",
-          "close": 60437.79
+          "time": "00:15",
+          "close": 58761.56
+        },
+        {
+          "time": "00:30",
+          "close": 58656.82
+        },
+        {
+          "time": "00:45",
+          "close": 58871.28
+        },
+        {
+          "time": "01:00",
+          "close": 59025.89
+        },
+        {
+          "time": "01:15",
+          "close": 58901.6
+        },
+        {
+          "time": "01:30",
+          "close": 58954.6
+        },
+        {
+          "time": "01:45",
+          "close": 58847.42
+        },
+        {
+          "time": "02:00",
+          "close": 58484.05
+        },
+        {
+          "time": "02:15",
+          "close": 58435.73
         }
       ]
     },
@@ -543,85 +631,105 @@
       "label": "黃金期貨",
       "symbol": "GC=F",
       "type": "Commodity",
-      "price": 3690.6,
-      "change": 51.0,
-      "changePercent": 1.4,
+      "price": 3662.4,
+      "change": 22.8,
+      "changePercent": 0.63,
       "trend": [
         {
-          "time": "07:00",
-          "close": 3698.0
+          "time": "20:15",
+          "close": 3678.7
         },
         {
-          "time": "07:15",
-          "close": 3721.9
+          "time": "20:30",
+          "close": 3677.9
         },
         {
-          "time": "07:30",
-          "close": 3715.7
+          "time": "20:45",
+          "close": 3672.6
         },
         {
-          "time": "07:45",
-          "close": 3720.4
+          "time": "21:00",
+          "close": 3672.3
         },
         {
-          "time": "08:00",
-          "close": 3712.0
+          "time": "21:15",
+          "close": 3665.3
         },
         {
-          "time": "08:15",
-          "close": 3706.0
+          "time": "21:30",
+          "close": 3657.2
         },
         {
-          "time": "08:30",
-          "close": 3700.0
+          "time": "21:45",
+          "close": 3653.0
         },
         {
-          "time": "08:45",
-          "close": 3717.4
+          "time": "22:00",
+          "close": 3640.7
         },
         {
-          "time": "09:00",
-          "close": 3707.6
+          "time": "22:15",
+          "close": 3641.4
         },
         {
-          "time": "09:15",
-          "close": 3714.3
+          "time": "22:30",
+          "close": 3645.9
         },
         {
-          "time": "09:30",
-          "close": 3702.4
+          "time": "22:45",
+          "close": 3679.8
         },
         {
-          "time": "09:45",
-          "close": 3699.3
+          "time": "23:00",
+          "close": 3663.6
         },
         {
-          "time": "10:00",
-          "close": 3694.0
+          "time": "23:15",
+          "close": 3667.8
         },
         {
-          "time": "10:15",
-          "close": 3694.6
+          "time": "23:30",
+          "close": 3660.9
         },
         {
-          "time": "10:30",
-          "close": 3690.7
+          "time": "23:45",
+          "close": 3666.7
         },
         {
-          "time": "10:45",
-          "close": 3693.0
+          "time": "00:00",
+          "close": 3664.2
         },
         {
-          "time": "11:00",
-          "close": 3700.0
+          "time": "00:15",
+          "close": 3652.4
         },
         {
-          "time": "11:15",
-          "close": 3695.7
+          "time": "00:30",
+          "close": 3654.1
         },
         {
-          "time": "11:30",
-          "close": 3690.6
+          "time": "00:45",
+          "close": 3657.1
+        },
+        {
+          "time": "01:00",
+          "close": 3663.1
+        },
+        {
+          "time": "01:15",
+          "close": 3659.1
+        },
+        {
+          "time": "01:30",
+          "close": 3659.9
+        },
+        {
+          "time": "01:45",
+          "close": 3669.1
+        },
+        {
+          "time": "02:00",
+          "close": 3662.4
         }
       ]
     }
