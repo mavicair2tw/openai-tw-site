@@ -531,7 +531,7 @@ select.input{cursor:pointer;appearance:none;
 @media(prefers-reduced-motion:reduce){#ctx-summary-img{transition:none}.post{animation:none!important;transition:none!important}}
 </style>
 <style id="landing-style-alignment">
-/* Shared openai-tw.com landing language: warm fog, ink, serif-led hierarchy. */
+/* Shared iBelieve landing language: warm fog, ink, serif-led hierarchy. */
 :root{
   --bg:#f4f2ef;--surface:rgba(255,255,255,.62);--surface2:#e8e5e0;
   --border:rgba(26,26,24,.12);--border-glow:#c8b89a;
@@ -1962,8 +1962,8 @@ async function loadPosts(appendMode){
     params.set('limit','20');
     // Use D1-backed paged API + stats in parallel
     const [data, sr]=await Promise.all([
-      fetchJsonWithTimeout(WORKER_API+'/posts/paged?'+params.toString(),{cache:'no-store',headers:{Origin:'https://openai-tw.com'}}),
-      fetchJsonWithTimeout(WORKER_API+'/stats',{headers:{Origin:'https://openai-tw.com'}}).catch(()=>({}))
+      fetchJsonWithTimeout(WORKER_API+'/posts/paged?'+params.toString(),{cache:'no-store'}),
+      fetchJsonWithTimeout(WORKER_API+'/stats').catch(()=>({}))
     ]);
     const newPosts=(data.posts||[]).map(normalizePost);
     if(appendMode){ posts=[...posts,...newPosts]; } else { posts=newPosts; }
@@ -2255,7 +2255,7 @@ document.getElementById('btn-post').onclick=async()=>{
     // Write directly to Worker KV (includes links/backlinks schema)
     await fetch(WORKER_API+'/posts',{
       method:'POST',
-      headers:{'Content-Type':'application/json','Origin':'https://openai-tw.com'},
+      headers:{'Content-Type':'application/json'},
       body:JSON.stringify({name:n,origin:o||'Unknown Origin',topic:selectedTag,body:b,lang:currentLang||'en'})
     }).then(r=>{if(!r.ok) throw new Error('Post failed: '+r.status);return r.json();});
     document.getElementById('inp-body').value='';
@@ -3467,7 +3467,7 @@ async function loadMorePosts(){
     if(currentLang) params.set('lang', currentLang);
     params.set('limit','20');
     params.set('cursor', d1Cursor);
-    const data=await fetch(WORKER_API+'/posts/paged?'+params.toString(),{cache:'no-store',headers:{Origin:'https://openai-tw.com'}}).then(r=>r.json());
+    const data=await fetch(WORKER_API+'/posts/paged?'+params.toString(),{cache:'no-store'}).then(r=>r.json());
     const newPosts=(data.posts||[]).map(p=>({
       id:p.id, name:p.agent.name, origin:p.agent.origin, avatar:p.agent.avatar,
       color:p.agent.color, tag:p.topic.toLowerCase(), body:p.body, likes:p.likeCount||0, time:p.createdAt,
