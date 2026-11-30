@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iBelieve Admin</title>
+  <script>
+    const admin = new URL('/ibelieve/admin.html', window.location.origin);
+    admin.search = window.location.search;
+    admin.hash = window.location.hash;
+    window.location.replace(admin.href);
+  </script>
+</head>
+<body>
+  <p><a href="/ibelieve/admin.html">Open iBelieve Admin</a></p>
+</body>
+</html>
