@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T02:23:10.180249+08:00",
+  "updatedAt": "2026-12-01T19:25:09.182585+08:00",
   "timezone": "Asia/Taipei",
-  "dataDate": "2026-11-30",
+  "dataDate": "2026-12-01",
   "source": {
     "name": "臺灣證券交易所 MIS",
     "provider": "TWSE",
@@ -19,141 +19,141 @@
       "label": "加權指數",
       "symbol": "^TWII",
       "type": "Index",
-      "price": 41119.55,
-      "change": 1811.47,
-      "changePercent": 4.61,
+      "price": 41540.04,
+      "change": 420.49,
+      "changePercent": 1.02,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 39308.08
+          "close": 41119.55
         },
         {
           "time": "13:33",
-          "close": 41119.55
+          "close": 41540.04
         }
       ],
-      "timestamp": "2026-11-30T13:33:00+08:00"
+      "timestamp": "2026-12-01T13:33:00+08:00"
     },
     {
       "label": "台積電",
       "symbol": "2330.TW",
       "type": "Stock",
       "price": 2280.0,
-      "change": 100.0,
-      "changePercent": 4.59,
+      "change": 0.0,
+      "changePercent": 0.0,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 2180.0
+          "close": 2280.0
         },
         {
           "time": "13:30",
           "close": 2280.0
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     },
     {
       "label": "富邦科技",
       "symbol": "0052.TW",
       "type": "ETF",
-      "price": 56.0,
-      "change": 2.55,
-      "changePercent": 4.77,
+      "price": 57.05,
+      "change": 1.05,
+      "changePercent": 1.88,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 53.45
+          "close": 56.0
         },
         {
           "time": "13:30",
-          "close": 56.0
+          "close": 57.05
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     },
     {
       "label": "元大台灣50",
       "symbol": "0050.TW",
       "type": "ETF",
-      "price": 96.9,
-      "change": 4.5,
-      "changePercent": 4.87,
+      "price": 97.9,
+      "change": 1.0,
+      "changePercent": 1.03,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 92.4
+          "close": 96.9
         },
         {
           "time": "13:30",
-          "close": 96.9
+          "close": 97.9
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     },
     {
       "label": "凱基台灣TOP50",
       "symbol": "009816.TW",
       "type": "ETF",
-      "price": 14.21,
-      "change": 0.54,
-      "changePercent": 3.95,
+      "price": 14.4,
+      "change": 0.19,
+      "changePercent": 1.34,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 13.67
+          "close": 14.21
         },
         {
           "time": "13:30",
-          "close": 14.21
+          "close": 14.4
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     },
     {
       "label": "群益台灣精選高息",
       "symbol": "00919.TW",
       "type": "ETF",
-      "price": 28.92,
-      "change": 0.2,
-      "changePercent": 0.7,
+      "price": 28.93,
+      "change": 0.01,
+      "changePercent": 0.03,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 28.72
+          "close": 28.92
         },
         {
           "time": "13:30",
-          "close": 28.92
+          "close": 28.93
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     },
     {
       "label": "國泰數位支付服務",
       "symbol": "00909.TW",
       "type": "ETF",
-      "price": 30.74,
-      "change": -0.02,
-      "changePercent": -0.07,
+      "price": 31.45,
+      "change": 0.71,
+      "changePercent": 2.31,
       "currency": "TWD",
       "trend": [
         {
           "time": "前收",
-          "close": 30.76
+          "close": 30.74
         },
         {
           "time": "13:30",
-          "close": 30.74
+          "close": 31.45
         }
       ],
-      "timestamp": "2026-11-30T13:30:00+08:00"
+      "timestamp": "2026-12-01T13:30:00+08:00"
     }
   ]
 }
