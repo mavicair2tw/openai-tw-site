@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:53:36.211027+08:00",
+  "updatedAt": "2026-12-18T19:59:17.266231+08:00",
   "timezone": "Asia/Taipei",
   "market": "US",
   "items": [
@@ -8,8 +8,8 @@
       "symbol": "TSM",
       "type": "Stock",
       "price": 357.11,
-      "change": 39.7,
-      "changePercent": 12.51,
+      "change": 23.71,
+      "changePercent": 7.11,
       "trend": [
         {
           "time": "23:00",
@@ -114,8 +114,8 @@
       "symbol": "GOOG",
       "type": "Stock",
       "price": 275.36,
-      "change": 16.44,
-      "changePercent": 6.35,
+      "change": 13.4,
+      "changePercent": 5.12,
       "trend": [
         {
           "time": "23:00",
@@ -220,8 +220,8 @@
       "symbol": "AMD",
       "type": "Stock",
       "price": 507.27,
-      "change": 91.48,
-      "changePercent": 22.0,
+      "change": 52.82,
+      "changePercent": 11.62,
       "trend": [
         {
           "time": "23:00",
@@ -326,8 +326,8 @@
       "symbol": "NVDA",
       "type": "Stock",
       "price": 137.95,
-      "change": 18.73,
-      "changePercent": 15.71,
+      "change": 14.67,
+      "changePercent": 11.9,
       "trend": [
         {
           "time": "23:00",
@@ -432,8 +432,8 @@
       "symbol": "TSLA",
       "type": "Stock",
       "price": 376.1,
-      "change": 9.92,
-      "changePercent": 2.71,
+      "change": 12.54,
+      "changePercent": 3.45,
       "trend": [
         {
           "time": "23:00",
@@ -749,41 +749,105 @@
       "label": "比特幣",
       "symbol": "BTC-USD",
       "type": "Crypto",
-      "price": 45288.6,
-      "change": 1300.06,
-      "changePercent": 2.96,
+      "price": 44460.53,
+      "change": -312.0,
+      "changePercent": -0.7,
       "trend": [
         {
-          "time": "08:00",
-          "close": 45240.87
+          "time": "14:00",
+          "close": 44883.62
         },
         {
-          "time": "08:15",
-          "close": 45275.53
+          "time": "14:15",
+          "close": 44860.28
         },
         {
-          "time": "08:30",
-          "close": 45135.75
+          "time": "14:30",
+          "close": 44803.16
         },
         {
-          "time": "08:45",
-          "close": 45196.76
+          "time": "14:45",
+          "close": 44783.98
         },
         {
-          "time": "09:00",
-          "close": 45165.0
+          "time": "15:00",
+          "close": 44834.21
         },
         {
-          "time": "09:15",
-          "close": 45326.44
+          "time": "15:15",
+          "close": 44760.76
         },
         {
-          "time": "09:30",
-          "close": 45292.31
+          "time": "15:30",
+          "close": 44750.38
         },
         {
-          "time": "09:45",
-          "close": 45288.6
+          "time": "15:45",
+          "close": 44771.81
+        },
+        {
+          "time": "16:00",
+          "close": 44730.4
+        },
+        {
+          "time": "16:15",
+          "close": 44604.12
+        },
+        {
+          "time": "16:30",
+          "close": 44558.36
+        },
+        {
+          "time": "16:45",
+          "close": 44654.54
+        },
+        {
+          "time": "17:00",
+          "close": 44575.75
+        },
+        {
+          "time": "17:15",
+          "close": 44632.19
+        },
+        {
+          "time": "17:30",
+          "close": 44498.48
+        },
+        {
+          "time": "17:45",
+          "close": 44377.1
+        },
+        {
+          "time": "18:00",
+          "close": 44259.58
+        },
+        {
+          "time": "18:15",
+          "close": 44225.97
+        },
+        {
+          "time": "18:30",
+          "close": 44440.34
+        },
+        {
+          "time": "18:45",
+          "close": 44567.3
+        },
+        {
+          "time": "19:00",
+          "close": 44550.66
+        },
+        {
+          "time": "19:15",
+          "close": 44455.14
+        },
+        {
+          "time": "19:30",
+          "close": 44436.22
+        },
+        {
+          "time": "19:45",
+          "close": 44460.53
         }
       ]
     },
@@ -791,105 +855,105 @@
       "label": "黃金期貨",
       "symbol": "GC=F",
       "type": "Commodity",
-      "price": 3726.8,
-      "change": 88.0,
-      "changePercent": 2.42,
+      "price": 3666.5,
+      "change": -68.1,
+      "changePercent": -1.82,
       "trend": [
         {
-          "time": "02:45",
-          "close": 3728.7
+          "time": "14:00",
+          "close": 3692.5
         },
         {
-          "time": "03:00",
-          "close": 3730.5
+          "time": "14:15",
+          "close": 3690.6
         },
         {
-          "time": "03:15",
-          "close": 3728.0
+          "time": "14:30",
+          "close": 3692.7
         },
         {
-          "time": "03:30",
-          "close": 3731.5
+          "time": "14:45",
+          "close": 3690.1
         },
         {
-          "time": "03:45",
-          "close": 3733.7
+          "time": "15:00",
+          "close": 3689.4
         },
         {
-          "time": "04:00",
-          "close": 3729.4
+          "time": "15:15",
+          "close": 3690.1
         },
         {
-          "time": "04:15",
-          "close": 3728.4
+          "time": "15:30",
+          "close": 3685.9
         },
         {
-          "time": "04:30",
-          "close": 3729.9
+          "time": "15:45",
+          "close": 3687.7
         },
         {
-          "time": "04:45",
-          "close": 3724.7
+          "time": "16:00",
+          "close": 3689.7
         },
         {
-          "time": "05:00",
-          "close": 3718.8
+          "time": "16:15",
+          "close": 3688.8
         },
         {
-          "time": "05:15",
-          "close": 3719.2
+          "time": "16:30",
+          "close": 3687.2
         },
         {
-          "time": "05:30",
-          "close": 3713.3
+          "time": "16:45",
+          "close": 3683.4
         },
         {
-          "time": "05:45",
-          "close": 3714.2
+          "time": "17:00",
+          "close": 3674.4
         },
         {
-          "time": "07:00",
-          "close": 3711.1
+          "time": "17:15",
+          "close": 3671.0
         },
         {
-          "time": "07:15",
-          "close": 3708.7
+          "time": "17:30",
+          "close": 3668.0
         },
         {
-          "time": "07:30",
-          "close": 3712.9
+          "time": "17:45",
+          "close": 3670.3
         },
         {
-          "time": "07:45",
-          "close": 3710.0
+          "time": "18:00",
+          "close": 3663.8
         },
         {
-          "time": "08:00",
-          "close": 3707.3
+          "time": "18:15",
+          "close": 3665.2
         },
         {
-          "time": "08:15",
-          "close": 3706.5
+          "time": "18:30",
+          "close": 3665.1
         },
         {
-          "time": "08:30",
-          "close": 3709.2
+          "time": "18:45",
+          "close": 3671.5
         },
         {
-          "time": "08:45",
-          "close": 3719.4
+          "time": "19:00",
+          "close": 3667.5
         },
         {
-          "time": "09:00",
-          "close": 3717.0
+          "time": "19:15",
+          "close": 3669.4
         },
         {
-          "time": "09:15",
-          "close": 3725.8
+          "time": "19:30",
+          "close": 3667.3
         },
         {
-          "time": "09:30",
-          "close": 3726.8
+          "time": "19:45",
+          "close": 3666.5
         }
       ]
     }
